@@ -45,7 +45,7 @@ This tool can generate game states with specific constraints, such as:
 
 1. **Compile the program**  
    ```bash
-   g++ -std=c++17 -O2 solitaire_generator.cpp -o solitaire_generator
+   g++ -std=c++17 -O2 state_generator.cpp -o state_generator
    ```
 
 2. **Modify `main()`**  
@@ -61,7 +61,7 @@ This tool can generate game states with specific constraints, such as:
 
 3. **Run the program**  
    ```bash
-   ./solitaire_generator
+   ./state_generator
    ```
    It will generate the files and print how long it took.
 
